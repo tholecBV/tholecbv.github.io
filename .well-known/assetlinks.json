@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.tholec.powerclash",
+      "sha256_cert_fingerprints": ["0D:45:D0:75:2E:BA:4C:FC:18:56:D3:31:2C:E8:88:3A:62:A9:F7:F5:BF:4F:2A:A6:DB:F7:A5:70:93:1E:D7:D5"]
+    }
+  }
+]
